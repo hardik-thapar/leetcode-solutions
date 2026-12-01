@@ -60,7 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Sorting](Topics/sorting/) | 4 |
-| [Stack](Topics/stack/) | 1 |
+| [stack](Topics/stack/) | 0 |
 | [String](Topics/string/) | 3 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
