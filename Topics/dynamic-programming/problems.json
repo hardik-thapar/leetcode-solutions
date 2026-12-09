@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-09T14:34:07.078Z",
+  "updatedAt": "2026-12-09T14:44:10.809Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "0494-target-sum/0494-target-sum.java",
           "sha": "1a58c7bfeeb19c5ba433281b66452e29b5e7de69",
           "lastSyncedAt": "2026-12-09T09:54:28.561Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "516",
+      "title": "Longest Palindromic Subsequence",
+      "slug": "longest-palindromic-subsequence",
+      "problemName": "0516-longest-palindromic-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+      "folderPath": "0516-longest-palindromic-subsequence/",
+      "readmePath": "0516-longest-palindromic-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0516-longest-palindromic-subsequence.java",
+          "path": "0516-longest-palindromic-subsequence/0516-longest-palindromic-subsequence.java",
+          "sha": "ee4e19a76bf3c3e4831407d82a0049fc7414b80d",
+          "lastSyncedAt": "2026-12-09T14:44:10.809Z"
         }
       ]
     },
