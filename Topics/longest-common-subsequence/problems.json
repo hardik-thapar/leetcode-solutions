@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "longest-common-subsequence",
+    "name": "Longest Common Subsequence",
+    "tagId": "122080"
+  },
+  "updatedAt": "2026-12-09T14:34:07.078Z",
+  "problems": [
+    {
+      "frontendId": "1143",
+      "title": "Longest Common Subsequence",
+      "slug": "longest-common-subsequence",
+      "problemName": "1143-longest-common-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/",
+      "folderPath": "1143-longest-common-subsequence/",
+      "readmePath": "1143-longest-common-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1143-longest-common-subsequence.java",
+          "path": "1143-longest-common-subsequence/1143-longest-common-subsequence.java",
+          "sha": "a92a5c269984eda9faccc34238f82de08f9a30c0",
+          "lastSyncedAt": "2026-12-09T14:34:07.078Z"
+        }
+      ]
+    }
+  ]
+}
