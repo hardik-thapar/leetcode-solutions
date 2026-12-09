@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-09T04:35:59.610Z",
+  "updatedAt": "2026-12-09T07:08:38.631Z",
   "problems": [
     {
       "frontendId": "5",
@@ -84,6 +84,26 @@
           "path": "0064-minimum-path-sum/0064-minimum-path-sum.java",
           "sha": "fae521c298ed7d11ead75bd8ed9c478c738df12c",
           "lastSyncedAt": "2026-11-25T04:28:25.768Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "120",
+      "title": "Triangle",
+      "slug": "triangle",
+      "problemName": "0120-triangle",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/triangle/",
+      "folderPath": "0120-triangle/",
+      "readmePath": "0120-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0120-triangle.java",
+          "path": "0120-triangle/0120-triangle.java",
+          "sha": "53def387f800b37b64fab23fac064591aa4cd525",
+          "lastSyncedAt": "2026-12-09T07:08:38.631Z"
         }
       ]
     },
