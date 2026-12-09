@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T14:34:07.078Z",
+  "updatedAt": "2026-12-09T14:44:10.809Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "0005-longest-palindromic-substring/0005-longest-palindromic-substring.java",
           "sha": "cae46edf7b1e93e75e771e933dbc6f400fd8d32c",
           "lastSyncedAt": "2026-11-21T17:47:44.604Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "516",
+      "title": "Longest Palindromic Subsequence",
+      "slug": "longest-palindromic-subsequence",
+      "problemName": "0516-longest-palindromic-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+      "folderPath": "0516-longest-palindromic-subsequence/",
+      "readmePath": "0516-longest-palindromic-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0516-longest-palindromic-subsequence.java",
+          "path": "0516-longest-palindromic-subsequence/0516-longest-palindromic-subsequence.java",
+          "sha": "ee4e19a76bf3c3e4831407d82a0049fc7414b80d",
+          "lastSyncedAt": "2026-12-09T14:44:10.809Z"
         }
       ]
     },
