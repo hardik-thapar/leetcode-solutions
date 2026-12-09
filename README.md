@@ -51,13 +51,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 12 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 14 |
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Knapsack Problem](Topics/knapsack-problem/) | 2 |
 | [Linked List](Topics/linked-list/) | 1 |
+| [Longest Common Subsequence](Topics/longest-common-subsequence/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 2 |
 | [Matrix](Topics/matrix/) | 3 |
@@ -67,7 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 3 |
+| [String](Topics/string/) | 5 |
 | [Timsort](Topics/timsort/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
