@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-09T09:54:28.561Z",
+  "updatedAt": "2026-12-09T14:34:07.078Z",
   "problems": [
     {
       "frontendId": "5",
@@ -184,6 +184,26 @@
           "path": "1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.java",
           "sha": "aa9db6af6e1239c373666c451d92be373c0f9c0b",
           "lastSyncedAt": "2026-11-21T12:52:31.545Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1143",
+      "title": "Longest Common Subsequence",
+      "slug": "longest-common-subsequence",
+      "problemName": "1143-longest-common-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/",
+      "folderPath": "1143-longest-common-subsequence/",
+      "readmePath": "1143-longest-common-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1143-longest-common-subsequence.java",
+          "path": "1143-longest-common-subsequence/1143-longest-common-subsequence.java",
+          "sha": "a92a5c269984eda9faccc34238f82de08f9a30c0",
+          "lastSyncedAt": "2026-12-09T14:34:07.078Z"
         }
       ]
     },
