@@ -5,7 +5,7 @@
     "name": "0-1 Knapsack",
     "tagId": "88229"
   },
-  "updatedAt": "2026-11-15T08:29:33.008Z",
+  "updatedAt": "2026-12-09T09:08:19.629Z",
   "problems": [
     {
       "frontendId": "416",
@@ -23,7 +23,7 @@
           "filename": "0416-partition-equal-subset-sum.java",
           "path": "0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.java",
           "sha": "8be6e9477a82680340d2dfc284c3fb752bfa07b4",
-          "lastSyncedAt": "2026-11-15T08:29:33.008Z"
+          "lastSyncedAt": "2026-12-09T09:08:19.629Z"
         }
       ]
     }
