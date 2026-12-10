@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-09T09:54:28.561Z",
+  "updatedAt": "2026-12-10T05:10:37.660Z",
   "problems": [
     {
       "frontendId": "63",
@@ -84,6 +84,26 @@
           "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.java",
           "sha": "961773f5b5efbecf0349bde715b52fd5a37fbc52",
           "lastSyncedAt": "2026-11-16T06:52:10.981Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "300",
+      "title": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "problemName": "0300-longest-increasing-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "folderPath": "0300-longest-increasing-subsequence/",
+      "readmePath": "0300-longest-increasing-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0300-longest-increasing-subsequence.java",
+          "path": "0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
+          "sha": "d055eebe14e20fa2f44454d01579b6d649eb1b5c",
+          "lastSyncedAt": "2026-12-10T05:10:37.660Z"
         }
       ]
     },
