@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "longest-increasing-subsequence",
+    "name": "Longest Increasing Subsequence",
+    "tagId": "122079"
+  },
+  "updatedAt": "2026-12-10T05:10:37.660Z",
+  "problems": [
+    {
+      "frontendId": "300",
+      "title": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "problemName": "0300-longest-increasing-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "folderPath": "0300-longest-increasing-subsequence/",
+      "readmePath": "0300-longest-increasing-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0300-longest-increasing-subsequence.java",
+          "path": "0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.java",
+          "sha": "d055eebe14e20fa2f44454d01579b6d649eb1b5c",
+          "lastSyncedAt": "2026-12-10T05:10:37.660Z"
+        }
+      ]
+    }
+  ]
+}
