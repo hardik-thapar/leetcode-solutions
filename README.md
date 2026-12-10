@@ -5,13 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 11 | 2 | 6 | 3 |
+| 12 | 2 | 7 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 6 |
+| 1 days | 3 days | 7 |
 
 | Date | Problems |
 | --- | ---: |
@@ -21,28 +21,29 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-11-21 | 4 |
 | 2026-11-22 | 1 |
 | 2026-11-25 | 1 |
+| 2026-12-10 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 8 | 73% |
-| Dynamic Programming | 6 | 55% |
-| Sorting | 4 | 36% |
-| Greedy | 3 | 27% |
-| String | 3 | 27% |
-| Hash Table | 2 | 18% |
-| Two Pointers | 2 | 18% |
-| Binary Search | 1 | 9% |
-| Counting | 1 | 9% |
-| Manacher | 1 | 9% |
+| Array | 9 | 75% |
+| Dynamic Programming | 7 | 58% |
+| Sorting | 4 | 33% |
+| Greedy | 3 | 25% |
+| String | 3 | 25% |
+| Hash Table | 2 | 17% |
+| Two Pointers | 2 | 17% |
+| Binary Search | 1 | 8% |
+| Counting | 1 | 8% |
+| Manacher | 1 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [0-1 Knapsack](Topics/0-1-knapsack/) | 2 |
-| [Array](Topics/array/) | 16 |
+| [Array](Topics/array/) | 18 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 3 |
@@ -51,7 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 15 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 16 |
 | [Graph Theory](Topics/graph/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Table](Topics/hash-table/) | 2 |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
+| [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 5 |
