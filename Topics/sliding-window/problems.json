@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sliding-window",
+    "name": "Sliding Window",
+    "tagId": "55821"
+  },
+  "updatedAt": "2026-12-10T13:58:53.890Z",
+  "problems": [
+    {
+      "frontendId": "413",
+      "title": "Arithmetic Slices",
+      "slug": "arithmetic-slices",
+      "problemName": "0413-arithmetic-slices",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/arithmetic-slices/",
+      "folderPath": "0413-arithmetic-slices/",
+      "readmePath": "0413-arithmetic-slices/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0413-arithmetic-slices.java",
+          "path": "0413-arithmetic-slices/0413-arithmetic-slices.java",
+          "sha": "24a65648d10dbbd9fac197728fed372a0ef5f06e",
+          "lastSyncedAt": "2026-12-10T13:58:53.890Z"
+        }
+      ]
+    }
+  ]
+}
