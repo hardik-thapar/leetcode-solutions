@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-10T04:24:36.706Z",
+  "updatedAt": "2026-12-10T04:41:32.739Z",
   "problems": [
     {
       "frontendId": "5",
@@ -183,7 +183,7 @@
           "filename": "0516-longest-palindromic-subsequence.java",
           "path": "0516-longest-palindromic-subsequence/0516-longest-palindromic-subsequence.java",
           "sha": "ee4e19a76bf3c3e4831407d82a0049fc7414b80d",
-          "lastSyncedAt": "2026-12-09T14:44:10.809Z"
+          "lastSyncedAt": "2026-12-10T04:41:32.739Z"
         }
       ]
     },
