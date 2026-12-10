@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T05:10:37.660Z",
+  "updatedAt": "2026-12-10T12:37:31.321Z",
   "problems": [
     {
       "frontendId": "63",
@@ -204,6 +204,26 @@
           "path": "0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "d02465af8e540fc10eff3c2003a5945d7a5d52c2",
           "lastSyncedAt": "2026-11-25T13:15:08.563Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "740",
+      "title": "Delete and Earn",
+      "slug": "delete-and-earn",
+      "problemName": "0740-delete-and-earn",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-and-earn/",
+      "folderPath": "0740-delete-and-earn/",
+      "readmePath": "0740-delete-and-earn/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0740-delete-and-earn.java",
+          "path": "0740-delete-and-earn/0740-delete-and-earn.java",
+          "sha": "143f523911cf95dc595f6c763eae57ad8d592c8b",
+          "lastSyncedAt": "2026-12-10T12:37:31.321Z"
         }
       ]
     },
