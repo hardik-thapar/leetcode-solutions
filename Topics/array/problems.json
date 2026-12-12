@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T13:58:53.890Z",
+  "updatedAt": "2026-12-12T08:29:35.394Z",
   "problems": [
     {
       "frontendId": "63",
@@ -123,7 +123,7 @@
           "filename": "0413-arithmetic-slices.java",
           "path": "0413-arithmetic-slices/0413-arithmetic-slices.java",
           "sha": "24a65648d10dbbd9fac197728fed372a0ef5f06e",
-          "lastSyncedAt": "2026-12-10T13:58:53.890Z"
+          "lastSyncedAt": "2026-12-12T08:29:35.394Z"
         }
       ]
     },
