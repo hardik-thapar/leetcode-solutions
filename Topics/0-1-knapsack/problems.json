@@ -5,7 +5,7 @@
     "name": "0-1 Knapsack",
     "tagId": "88229"
   },
-  "updatedAt": "2026-12-09T09:54:28.561Z",
+  "updatedAt": "2026-12-14T05:23:44.110Z",
   "problems": [
     {
       "frontendId": "416",
@@ -44,6 +44,26 @@
           "path": "0494-target-sum/0494-target-sum.java",
           "sha": "1a58c7bfeeb19c5ba433281b66452e29b5e7de69",
           "lastSyncedAt": "2026-12-09T09:54:28.561Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1049",
+      "title": "Last Stone Weight II",
+      "slug": "last-stone-weight-ii",
+      "problemName": "1049-last-stone-weight-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/last-stone-weight-ii/",
+      "folderPath": "1049-last-stone-weight-ii/",
+      "readmePath": "1049-last-stone-weight-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1049-last-stone-weight-ii.java",
+          "path": "1049-last-stone-weight-ii/1049-last-stone-weight-ii.java",
+          "sha": "b813a912f66ccca9157381be6091351b487e4186",
+          "lastSyncedAt": "2026-12-14T05:23:44.110Z"
         }
       ]
     }
