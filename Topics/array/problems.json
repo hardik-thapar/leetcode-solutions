@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T08:29:35.394Z",
+  "updatedAt": "2026-12-14T05:23:44.110Z",
   "problems": [
     {
       "frontendId": "63",
@@ -304,6 +304,26 @@
           "path": "0994-rotting-oranges/0994-rotting-oranges.java",
           "sha": "65341f338bff066b72361014549e5ed8f468f11b",
           "lastSyncedAt": "2026-11-14T04:49:59.087Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1049",
+      "title": "Last Stone Weight II",
+      "slug": "last-stone-weight-ii",
+      "problemName": "1049-last-stone-weight-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/last-stone-weight-ii/",
+      "folderPath": "1049-last-stone-weight-ii/",
+      "readmePath": "1049-last-stone-weight-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1049-last-stone-weight-ii.java",
+          "path": "1049-last-stone-weight-ii/1049-last-stone-weight-ii.java",
+          "sha": "b813a912f66ccca9157381be6091351b487e4186",
+          "lastSyncedAt": "2026-12-14T05:23:44.110Z"
         }
       ]
     },
